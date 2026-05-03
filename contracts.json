@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1777363855727",
+    "name": "Home insurrence",
+    "vendor": "Gautami Desale",
+    "vendorEmail": "gautamidesale192@gmail.com",
+    "value": "1300",
+    "category": "General",
+    "expiryDate": "2026-04-29",
+    "notified": [
+      "1d"
+    ]
+  },
+  {
+    "id": "1777367941832",
+    "name": "car insurrence",
+    "vendor": "P R patil",
+    "vendorEmail": "patil.pankaj01@gmail.com",
+    "value": "10000",
+    "category": "General",
+    "expiryDate": "2026-04-29",
+    "notified": [
+      "1d"
+    ]
+  }
+]
